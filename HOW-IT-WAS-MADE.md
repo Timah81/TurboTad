@@ -13,13 +13,11 @@ I decided what TurboTad should do, how its controls should feel, which behaviors
 - Directed investigations when the game's native input or movement behavior interfered with the desired controls.
 - Tested flight handling with my own controls, described problems I encountered, and accepted or rejected fixes based on actual gameplay.
 - Ran repeated GUI, profile, input, audio, and clean-install tests and decided which results were good enough for release.
-- Set the release boundaries, including separation from the Racing Gates project and warnings about extreme-speed surface breaches.
 
 **The AI tools — programming, analysis, research, and review**
 
 - ChatGPT and DeepSeek were major contributors to implementation, debugging, and technical investigation, including reverse-engineering-assisted work.
-- Claude and ChatGPT were also used as code auditors. Additional free AI services were consulted at different stages for alternative reviews and second opinions.
-- Google Search was used during informal research and checking. A search result or an informal AI opinion is not the same thing as an independent source-code audit.
+- Claude and ChatGPT were also used as code auditors. Additional free AI services were consulted at different stages for alternative reviews and audits.
 - AI tools assisted with automated tests, documentation, code review, release-candidate packaging, and troubleshooting.
 
 These are the principal roles I can describe accurately; this is not an exhaustive per-file attribution of every model or session.
