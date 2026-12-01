@@ -1,6 +1,6 @@
 # How TurboTad was made
 
-TurboTad is an AI-developed mod created under human direction. I did not personally hand-write its source code, and I don't want players to mistake an AI-assisted development process for conventional solo programming.
+TurboTad is an AI developed mod created under human direction. I did not personally hand write its source code, and I don't want players to mistake an AI assisted development process for conventional solo programming.
 
 I decided what TurboTad should do, how its controls should feel, which behaviors mattered, and what counted as an acceptable result. I directed the research, chose which changes to keep, tested the mod myself, and made the final calls on scope and safety.
 
@@ -20,7 +20,7 @@ I decided what TurboTad should do, how its controls should feel, which behaviors
 - Claude and ChatGPT were also used as code auditors. Additional free AI services were consulted at different stages for alternative reviews and audits.
 - AI tools assisted with automated tests, documentation, code review, release-candidate packaging, and troubleshooting.
 
-These are the principal roles I can describe accurately; this is not an exhaustive per-file attribution of every model or session.
+These are the principal roles I can describe accurately.
 
 ## How it was tested
 
